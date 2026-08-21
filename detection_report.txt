@@ -1,0 +1,36 @@
+PYTHON SUSPICIOUS LOGIN DETECTOR
+======================================
+
+Events analyzed: 12
+Alerts generated: 4
+
+Alert 1
+Severity: HIGH
+Rule:     Success After Repeated Failures
+IP:       203.0.113.50
+User(s):  admin
+Details:  Successful login occurred after 5 failed attempts from the same IP.
+--------------------------------------
+Alert 2
+Severity: MEDIUM
+Rule:     Repeated Failed Logins
+IP:       203.0.113.50
+User(s):  -
+Details:  5 failed login attempts observed.
+--------------------------------------
+Alert 3
+Severity: MEDIUM
+Rule:     Repeated Failed Logins
+IP:       198.51.100.20
+User(s):  -
+Details:  4 failed login attempts observed.
+--------------------------------------
+Alert 4
+Severity: HIGH
+Rule:     Multi-Account Targeting
+IP:       203.0.113.50
+User(s):  admin, apatel, awilliams, jsmith, mgarcia
+Details:  Authentication failures targeted 5 distinct accounts.
+--------------------------------------
+
+Analyst note: Detection rules identify activity for review. An alert does not by itself prove malicious behavior.
